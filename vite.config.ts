@@ -49,6 +49,7 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
   server: {
+    host: 'localhost', // Keep the development server on loopback
     port: 5173,
     strictPort: false,
     hmr: {
@@ -68,7 +69,7 @@ export default defineConfig({
       ignored: ['**/node_modules/**', '**/.git/**'], // Ignore unnecessary files
     },
     middlewareMode: false,
-    cors: true,
+    // Keep Vite's same-origin/loopback CORS defaults; do not allow arbitrary origins.
     open: false,
     // Force shutdown on errors
     force: true,
